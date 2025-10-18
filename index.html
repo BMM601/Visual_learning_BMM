@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Learning Hub - مركز التعلم البصري</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <svg class="logo" viewBox="0 0 100 100" width="50" height="50">
+                    <circle cx="50" cy="50" r="45" fill="#4A90E2" stroke="#2E5BBA" stroke-width="2" />
+                    <circle cx="50" cy="50" r="25" fill="#E8F4FD" />
+                    <circle cx="50" cy="50" r="15" fill="#2E5BBA" />
+                    <circle cx="50" cy="50" r="8" fill="#E8F4FD" />
+                    <path d="M35 35 L65 35 M35 65 L65 65 M50 20 L50 80" stroke="#2E5BBA" stroke-width="2" fill="none" />
+                </svg>
+                <h1>Visual Learning Hub</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+                <li><a href="#visual-basics" class="nav-link">الأساسيات البصرية</a></li>
+                <li><a href="#image-optimization" class="nav-link">تحسين الصور</a></li>
+                <li><a href="#design-elements" class="nav-link">عناصر التصميم</a></li>
+                <li><a href="#visual-comparisons" class="nav-link">المقارنات البصرية</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>مرحباً بك في مركز التعلم البصري</h2>
+                <p>اكتشف عالم التصميم البصري والوسائط المتعددة من خلال تجربة تعليمية تفاعلية وممتعة</p>
+                <div class="hero-animation">
+                    <svg class="floating-shapes" viewBox="0 0 400 200">
+                        <circle cx="50" cy="50" r="20" fill="#4A90E2" opacity="0.7">
+                            <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10; 0,0"
+                                dur="3s" repeatCount="indefinite" />
+                        </circle>
+                        <rect x="150" y="40" width="30" height="30" fill="#8B5CF6" opacity="0.7">
+                            <animateTransform attributeName="transform" type="rotate" values="0 165 55; 360 165 55"
+                                dur="4s" repeatCount="indefinite" />
+                        </rect>
+                        <polygon points="300,30 320,60 280,60" fill="#F59E0B" opacity="0.7">
+                            <animateTransform attributeName="transform" type="scale" values="1; 1.2; 1" dur="2s"
+                                repeatCount="indefinite" />
+                        </polygon>
+                    </svg>
+                </div>
+                <a href="#visual-basics" class="cta-button">ابدأ رحلتك التعليمية</a>
+            </div>
+        </section>
+
+        <!-- Visual Basics Section -->
+        <section id="visual-basics" class="content-section">
+            <div class="container">
+                <h2>الأساسيات البصرية</h2>
+
+                <!-- Section Header -->
+                <div class="section-header">
+                    <div class="section-icon">
+                        <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.94-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
+                        </svg>
+                    </div>
+                    <h3>الألوان والتوازن البصري</h3>
+                    <p>تعلم كيفية اختيار الألوان المناسبة وإنشاء توازن بصري مثالي في تصميماتك. الألوان لها تأثير نفسي
+                        قوي على المشاهدين.</p>
+                </div>
+
+                <!-- Content Cards -->
+                <div class="content-cards">
+                    <!-- Description Card -->
+                    <div class="content-card description-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                    <path
+                                        d="M9 11H7v6h2v-6zm4 0h-2v6h2v-6zm4 0h-2v6h2v-6zm2.5-9H19V1h-2v1H7V1H5v1H4.5C3.67 2 3 2.67 3 3.5v15c0 .83.67 1.5 1.5 1.5h15c.83 0 1.5-.67 1.5-1.5v-15c0-.83-.67-1.5-1.5-1.5zM19 18.5H5V8h14v10.5z" />
+                                </svg>
+                            </div>
+                            <h4>المفاهيم الأساسية</h4>
+                        </div>
+                        <div class="card-content">
+                            <ul class="learning-points">
+                                <li>الألوان الأساسية والثانوية</li>
+                                <li>نظرية الألوان والتكامل</li>
+                                <li>التوازن البصري في التصميم</li>
+                                <li>استخدام الألوان للتعبير عن المشاعر</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Diagram Card -->
+                    <div class="content-card visual-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.94-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
+                                </svg>
+                            </div>
+                            <h4>عجلة الألوان التفاعلية</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="interactive-diagram">
+                                <svg class="color-wheel" viewBox="0 0 300 300">
+                                    <defs>
+                                        <radialGradient id="colorGradient" cx="50%" cy="50%" r="50%">
+                                            <stop offset="0%" style="stop-color:#FF0000;stop-opacity:1" />
+                                            <stop offset="16.66%" style="stop-color:#FF8000;stop-opacity:1" />
+                                            <stop offset="33.33%" style="stop-color:#FFFF00;stop-opacity:1" />
+                                            <stop offset="50%" style="stop-color:#00FF00;stop-opacity:1" />
+                                            <stop offset="66.66%" style="stop-color:#0080FF;stop-opacity:1" />
+                                            <stop offset="83.33%" style="stop-color:#8000FF;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#FF0000;stop-opacity:1" />
+                                        </radialGradient>
+                                    </defs>
+                                    <circle cx="150" cy="150" r="120" fill="url(#colorGradient)" stroke="#333"
+                                        stroke-width="2" />
+                                    <circle cx="150" cy="150" r="60" fill="#fff" stroke="#333" stroke-width="2" />
+                                    <text x="150" y="155" text-anchor="middle" font-size="14" fill="#333">الألوان</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Video Card -->
+                    <div class="content-card video-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                    <path d="M8 5v14l11-7z" />
+                                </svg>
+                            </div>
+                            <h4>فيديو تعليمي</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="video-wrapper" data-video="videos/The Power of Colors.mp4">
+                                <div class="video-poster">
+                                    <img src="images/color-theory-poster.webp" alt="فيديو نظرية الألوان"
+                                        class="poster-image">
+                                    <div class="play-button-overlay">
+                                        <svg viewBox="0 0 24 24" width="80" height="80" fill="rgba(255,255,255,0.9)">
+                                            <path d="M8 5v14l11-7z" />
+                                        </svg>
+                                    </div>
+                                    <div class="video-info">
+                                        <h5>نظرية الألوان</h5>
+                                        <p>تعلم أساسيات الألوان والتوازن البصري</p>
+                                        <span class="video-duration">2:30 دقيقة</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Image Optimization Section -->
+        <section id="image-optimization" class="content-section">
+            <div class="container">
+                <h2>تحسين الصور</h2>
+
+                <!-- Section Header -->
+                <div class="section-header">
+                    <div class="section-icon">
+                        <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                            <path
+                                d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z" />
+                        </svg>
+                    </div>
+                    <h3>معالجة الصور وضغطها</h3>
+                    <p>تعلم كيفية تحسين الصور للويب مع الحفاظ على الجودة العالية. اكتشف صيغ الصور المختلفة ومتى تستخدم
+                        كل منها.</p>
+                </div>
+
+                <!-- Content Cards -->
+                <div class="content-cards">
+                    <!-- Description Card -->
+                    <div class="content-card description-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                    <path
+                                        d="M9 11H7v6h2v-6zm4 0h-2v6h2v-6zm4 0h-2v6h2v-6zm2.5-9H19V1h-2v1H7V1H5v1H4.5C3.67 2 3 2.67 3 3.5v15c0 .83.67 1.5 1.5 1.5h15c.83 0 1.5-.67 1.5-1.5v-15c0-.83-.67-1.5-1.5-1.5zM19 18.5H5V8h14v10.5z" />
+                                </svg>
+                            </div>
+                            <h4>تقنيات التحسين</h4>
+                        </div>
+                        <div class="card-content">
+                            <ul class="learning-points">
+                                <li>صيغ الصور: JPEG, PNG, WebP, AVIF</li>
+                                <li>تقنيات الضغط بدون فقدان</li>
+                                <li>اختيار الدقة المناسبة</li>
+                                <li>تحسين الصور للشاشات المختلفة</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Diagram Card -->
+                    <div class="content-card visual-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.94-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
+                                </svg>
+                            </div>
+                            <h4>مخطط الضغط التفاعلي</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="interactive-diagram">
+                                <svg class="compression-diagram" viewBox="0 0 400 200">
+                                    <rect x="20" y="50" width="80" height="100" fill="#4A90E2" opacity="0.8">
+                                        <animate attributeName="opacity" values="0.8; 0.4; 0.8" dur="2s"
+                                            repeatCount="indefinite" />
+                                    </rect>
+                                    <text x="60" y="45" text-anchor="middle" font-size="12" fill="#333">صورة
+                                        أصلية</text>
+                                    <text x="60" y="160" text-anchor="middle" font-size="10" fill="#333">2.5 MB</text>
+
+                                    <path d="M120 100 L180 100" stroke="#333" stroke-width="2"
+                                        marker-end="url(#arrowhead)" />
+                                    <text x="150" y="95" text-anchor="middle" font-size="10" fill="#333">ضغط</text>
+
+                                    <rect x="200" y="50" width="80" height="100" fill="#8B5CF6" opacity="0.8">
+                                        <animate attributeName="opacity" values="0.8; 0.4; 0.8" dur="2s"
+                                            repeatCount="indefinite" />
+                                    </rect>
+                                    <text x="240" y="45" text-anchor="middle" font-size="12" fill="#333">صورة
+                                        محسنة</text>
+                                    <text x="240" y="160" text-anchor="middle" font-size="10" fill="#333">450 KB</text>
+
+                                    <defs>
+                                        <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5"
+                                            orient="auto">
+                                            <polygon points="0 0, 10 3.5, 0 7" fill="#333" />
+                                        </marker>
+                                    </defs>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Video Card -->
+                    <div class="content-card video-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                    <path d="M8 5v14l11-7z" />
+                                </svg>
+                            </div>
+                            <h4>فيديو تعليمي</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="video-wrapper" data-video="videos/Optimizing Images for the Web.mp4">
+                                <div class="video-poster">
+                                    <img src="images/image-optimization-poster.webp" alt="فيديو تحسين الصور"
+                                        class="poster-image">
+                                    <div class="play-button-overlay">
+                                        <svg viewBox="0 0 24 24" width="80" height="80" fill="rgba(255,255,255,0.9)">
+                                            <path d="M8 5v14l11-7z" />
+                                        </svg>
+                                    </div>
+                                    <div class="video-info">
+                                        <h5>تحسين الصور للويب</h5>
+                                        <p>تعلم تقنيات معالجة وضغط الصور</p>
+                                        <span class="video-duration">3:15 دقيقة</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Design Elements Section -->
+        <section id="design-elements" class="content-section">
+            <div class="container">
+                <h2>عناصر التصميم</h2>
+
+                <!-- Section Header -->
+                <div class="section-header">
+                    <div class="section-icon">
+                        <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                        </svg>
+                    </div>
+                    <h3>تكوين التصميم</h3>
+                    <p>اكتشف كيفية ترتيب العناصر المختلفة في التصميم لإنشاء تجربة بصرية متناسقة ومؤثرة.</p>
+                </div>
+
+                <!-- Content Cards -->
+                <div class="content-cards">
+                    <!-- Description Card -->
+                    <div class="content-card description-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                    <path
+                                        d="M9 11H7v6h2v-6zm4 0h-2v6h2v-6zm4 0h-2v6h2v-6zm2.5-9H19V1h-2v1H7V1H5v1H4.5C3.67 2 3 2.67 3 3.5v15c0 .83.67 1.5 1.5 1.5h15c.83 0 1.5-.67 1.5-1.5v-15c0-.83-.67-1.5-1.5-1.5zM19 18.5H5V8h14v10.5z" />
+                                </svg>
+                            </div>
+                            <h4>مبادئ التصميم</h4>
+                        </div>
+                        <div class="card-content">
+                            <ul class="learning-points">
+                                <li>التوازن والتناسق</li>
+                                <li>استخدام المساحات البيضاء</li>
+                                <li>التدرج الهرمي للمعلومات</li>
+                                <li>التناسق في الخطوط والألوان</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Diagram Card -->
+                    <div class="content-card visual-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.94-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
+                                </svg>
+                            </div>
+                            <h4>مخطط التوازن البصري</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="interactive-diagram">
+                                <svg class="layout-balance" viewBox="0 0 400 250">
+                                    <rect x="20" y="20" width="160" height="100" fill="#E8F4FD" stroke="#4A90E2"
+                                        stroke-width="2" rx="5" />
+                                    <text x="100" y="45" text-anchor="middle" font-size="14" fill="#333">نص</text>
+                                    <text x="100" y="65" text-anchor="middle" font-size="12" fill="#666">محتوى
+                                        تعليمي</text>
+
+                                    <rect x="220" y="20" width="160" height="100" fill="#F3E8FF" stroke="#8B5CF6"
+                                        stroke-width="2" rx="5" />
+                                    <circle cx="300" cy="70" r="30" fill="#8B5CF6" opacity="0.7" />
+                                    <text x="300" y="75" text-anchor="middle" font-size="12" fill="white">صورة</text>
+
+                                    <rect x="20" y="140" width="360" height="80" fill="#FEF3C7" stroke="#F59E0B"
+                                        stroke-width="2" rx="5" />
+                                    <text x="200" y="165" text-anchor="middle" font-size="14" fill="#333">عناصر
+                                        تفاعلية</text>
+                                    <text x="200" y="185" text-anchor="middle" font-size="12" fill="#666">أزرار
+                                        وروابط</text>
+
+                                    <path d="M100 120 L100 140 M300 120 L300 140" stroke="#333" stroke-width="1"
+                                        stroke-dasharray="5,5" />
+                                    <text x="200" y="135" text-anchor="middle" font-size="10" fill="#666">التوازن
+                                        البصري</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Video Card -->
+                    <div class="content-card video-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                    <path d="M8 5v14l11-7z" />
+                                </svg>
+                            </div>
+                            <h4>فيديو تعليمي</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="video-wrapper" data-video="videos/Building Balanced Designs.mp4">
+                                <div class="video-poster">
+                                    <img src="images/design-elements-poster.webp" alt="فيديو عناصر التصميم"
+                                        class="poster-image">
+                                    <div class="play-button-overlay">
+                                        <svg viewBox="0 0 24 24" width="80" height="80" fill="rgba(255,255,255,0.9)">
+                                            <path d="M8 5v14l11-7z" />
+                                        </svg>
+                                    </div>
+                                    <div class="video-info">
+                                        <h5>عناصر التصميم المتوازن</h5>
+                                        <p>تعلم مبادئ التوازن والتكوين البصري</p>
+                                        <span class="video-duration">2:45 دقيقة</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Visual Comparisons Section -->
+        <section id="visual-comparisons" class="content-section">
+            <div class="container">
+                <h2>المقارنات البصرية</h2>
+
+                <!-- Section Header -->
+                <div class="section-header">
+                    <div class="section-icon">
+                        <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                            <path
+                                d="M9 11H7v6h2v-6zm4 0h-2v6h2v-6zm4 0h-2v6h2v-6zm2.5-9H19V1h-2v1H7V1H5v1H4.5C3.67 2 3 2.67 3 3.5v15c0 .83.67 1.5 1.5 1.5h15c.83 0 1.5-.67 1.5-1.5v-15c0-.83-.67-1.5-1.5-1.5zM19 18.5H5V8h14v10.5z" />
+                        </svg>
+                    </div>
+                    <h3>مقارنات تفاعلية</h3>
+                    <p>اكتشف الفروقات البصرية والتقنية بين التقنيات المختلفة في التصميم والوسائط المتعددة</p>
+                </div>
+
+                <!-- Comparison Cards Grid -->
+                <div class="comparison-cards">
+                    <!-- 2D vs 3D Animation Card -->
+                    <div class="comparison-card">
+                        <div class="card-image">
+                            <img src="images/2D vs 3D Animation.webp" alt="مقارنة الرسوم ثنائية وثلاثية الأبعاد"
+                                class="comparison-img">
+                        </div>
+                        <div class="card-content">
+                            <h4>الرسوم ثنائية مقابل ثلاثية الأبعاد</h4>
+                            <p>مقارنة شاملة بين تقنيات الرسوم ثنائية وثلاثية الأبعاد في الرسوم المتحركة</p>
+                            <div class="comparison-features">
+                                <div class="feature-item">
+                                    <span class="feature-label">2D:</span>
+                                    <span class="feature-desc">ألوان مسطحة، خطوط نظيفة</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-label">3D:</span>
+                                    <span class="feature-desc">إضاءة واقعية، عمق ثلاثي</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- JPEG vs WebP Card -->
+                    <div class="comparison-card">
+                        <div class="card-image">
+                            <img src="images/JPEG vs. WebP.webp" alt="مقارنة صيغ الصور" class="comparison-img">
+                        </div>
+                        <div class="card-content">
+                            <h4>JPEG مقابل WebP</h4>
+                            <p>مقارنة بين صيغ ضغط الصور المختلفة وكفاءتها</p>
+                            <div class="comparison-features">
+                                <div class="feature-item">
+                                    <span class="feature-label">JPEG:</span>
+                                    <span class="feature-desc">2.5MB، جودة متوسطة</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-label">WebP:</span>
+                                    <span class="feature-desc">450KB، جودة عالية</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Light vs Dark Mode Card -->
+                    <div class="comparison-card">
+                        <div class="card-image">
+                            <img src="images/Light vs. Dark Mode.webp" alt="مقارنة الوضع الفاتح والداكن"
+                                class="comparison-img">
+                        </div>
+                        <div class="card-content">
+                            <h4>الوضع الفاتح مقابل الداكن</h4>
+                            <p>مقارنة بين أنماط الواجهة الفاتحة والداكنة وتأثيرهما على المستخدم</p>
+                            <div class="comparison-features">
+                                <div class="feature-item">
+                                    <span class="feature-label">فاتح:</span>
+                                    <span class="feature-desc">خلفية بيضاء، نص داكن</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-label">داكن:</span>
+                                    <span class="feature-desc">خلفية داكنة، نص فاتح</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Responsive Design Card -->
+                    <div class="comparison-card">
+                        <div class="card-image">
+                            <img src="images/Responsive Design.webp" alt="التصميم المتجاوب" class="comparison-img">
+                            <div class="image-overlay">
+                                <div class="play-icon">
+                                    <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                                        <path d="M8 5v14l11-7z" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h4>التصميم المتجاوب</h4>
+                            <p>مقارنة بين عرض الموقع على الأجهزة المختلفة</p>
+                            <div class="comparison-features">
+                                <div class="feature-item">
+                                    <span class="feature-label">موبايل:</span>
+                                    <span class="feature-desc">تخطيط عمودي، أزرار كبيرة</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-label">ديسكتوب:</span>
+                                    <span class="feature-desc">تخطيط أفقي، تفاصيل أكثر</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Design Evolution Card -->
+                    <div class="comparison-card">
+                        <div class="card-image">
+                            <img src="images/Design Evolution.webp" alt="تطور التصميم" class="comparison-img">
+                            <div class="image-overlay">
+                                <div class="play-icon">
+                                    <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                                        <path d="M8 5v14l11-7z" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h4>تطور التصميم</h4>
+                            <p>رحلة التصميم من التقليدي إلى الحديث</p>
+                            <div class="comparison-features">
+                                <div class="feature-item">
+                                    <span class="feature-label">تقليدي:</span>
+                                    <span class="feature-desc">خطوط serif، ألوان محافظة</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-label">حديث:</span>
+                                    <span class="feature-desc">خطوط sans-serif، ألوان حيوية</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Analog vs Digital Card -->
+                    <div class="comparison-card">
+                        <div class="card-image">
+                            <img src="images/Analog vs. Digital.webp" alt="التصميم التناظري مقابل الرقمي"
+                                class="comparison-img">
+                            <div class="image-overlay">
+                                <div class="play-icon">
+                                    <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                                        <path d="M8 5v14l11-7z" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h4>التصميم التناظري مقابل الرقمي</h4>
+                            <p>مقارنة بين أدوات التصميم التقليدية والرقمية</p>
+                            <div class="comparison-features">
+                                <div class="feature-item">
+                                    <span class="feature-label">تناظري:</span>
+                                    <span class="feature-desc">أدوات يدوية، مواد فيزيائية</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-label">رقمي:</span>
+                                    <span class="feature-desc">برامج حاسوب، أدوات إلكترونية</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Visual Learning Hub - جميع الحقوق محفوظة</p>
+        <p>تم تطوير هذا الموقع باستخدام تقنيات الذكاء الاصطناعي</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

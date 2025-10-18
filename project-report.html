@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تقرير مشروع Visual Learning Hub</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 2cm;
+        }
+
+        body {
+            font-family: 'Cairo', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 21cm;
+            margin: 0 auto;
+            padding: 0;
+            background: white;
+        }
+
+        .cover-page {
+            text-align: center;
+            padding: 3cm 0;
+            page-break-after: always;
+            background: linear-gradient(135deg, #4A90E2, #8B5CF6);
+            color: white;
+            margin: -2cm -2cm 0 -2cm;
+            padding: 4cm 2cm;
+        }
+
+        .university-logo {
+            width: 150px;
+            height: 150px;
+            background: white;
+            border-radius: 50%;
+            margin: 0 auto 2cm;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+            color: #4A90E2;
+        }
+
+        .project-title {
+            font-size: 2.5em;
+            font-weight: bold;
+            margin: 1cm 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .course-info {
+            font-size: 1.2em;
+            margin: 0.5cm 0;
+        }
+
+        .student-info {
+            margin-top: 2cm;
+            font-size: 1.1em;
+        }
+
+        .date {
+            margin-top: 1cm;
+            font-size: 1em;
+        }
+
+        .page {
+            page-break-after: always;
+            padding: 2cm 0;
+        }
+
+        .page:last-child {
+            page-break-after: avoid;
+        }
+
+        h1 {
+            color: #4A90E2;
+            font-size: 2em;
+            margin-bottom: 1cm;
+            border-bottom: 3px solid #4A90E2;
+            padding-bottom: 0.5cm;
+        }
+
+        h2 {
+            color: #8B5CF6;
+            font-size: 1.5em;
+            margin: 1cm 0 0.5cm 0;
+        }
+
+        h3 {
+            color: #F59E0B;
+            font-size: 1.2em;
+            margin: 0.8cm 0 0.3cm 0;
+        }
+
+        .structure-tree {
+            background: #f8f9fa;
+            padding: 1cm;
+            border-radius: 10px;
+            font-family: 'Courier New', monospace;
+            margin: 1cm 0;
+            border-right: 4px solid #4A90E2;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1cm 0;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: right;
+        }
+
+        th {
+            background: #4A90E2;
+            color: white;
+            font-weight: bold;
+        }
+
+        tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+
+        .highlight {
+            background: #E8F4FD;
+            padding: 0.5cm;
+            border-radius: 5px;
+            margin: 0.5cm 0;
+            border-right: 4px solid #4A90E2;
+        }
+
+        .tech-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1cm;
+            margin: 1cm 0;
+        }
+
+        .tech-item {
+            background: #F3E8FF;
+            padding: 1cm;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .ai-tools {
+            background: #FEF3C7;
+            padding: 1cm;
+            border-radius: 10px;
+            margin: 1cm 0;
+            border-right: 4px solid #F59E0B;
+        }
+
+        .conclusion {
+            background: linear-gradient(135deg, #E8F4FD, #F3E8FF);
+            padding: 1.5cm;
+            border-radius: 15px;
+            margin: 1cm 0;
+        }
+
+        .logo-preview {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, #4A90E2, #8B5CF6);
+            border-radius: 50%;
+            margin: 1cm auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        @media print {
+            body {
+                font-size: 12pt;
+            }
+
+            .page {
+                page-break-after: always;
+            }
+
+            .page:last-child {
+                page-break-after: avoid;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- الصفحة الأولى: الغلاف -->
+    <div class="cover-page">
+        <div class="university-logo">
+            الجامعة الافتراضية السورية
+        </div>
+
+        <div class="course-info">
+            <strong>نظم الوسائط المتعددة</strong><br>
+            ITE_BMM601 + ISE_MM
+        </div>
+
+        <div class="project-title">Visual Learning Hub</div>
+        <div class="project-title" style="font-size: 1.5em; margin-top: 0.5cm;">مركز التعلم البصري</div>
+
+        <div class="student-info">
+            <strong>الطالب:</strong> [اسم الطالب]<br>
+            <strong>الرقم الجامعي:</strong> [رقم الطالب]
+        </div>
+
+        <div class="date">
+            <strong>التاريخ:</strong> أكتوبر 2025
+        </div>
+
+        <div class="logo-preview">
+            Visual<br>Learning<br>Hub
+        </div>
+    </div>
+
+    <!-- الصفحة الثانية: المقدمة -->
+    <div class="page">
+        <h1>مقدمة عامة</h1>
+
+        <p>يهدف هذا المشروع إلى بناء موقع ويب تعليمي ثابت يقدم مفاهيم التصميم البصري والوسائط المتعددة بطريقة تفاعلية
+            وممتعة للطلاب. يعتمد الموقع على استخدام الصور والفيديوهات التعليمية لتوضيح الأفكار النظرية عملياً، مما يساعد
+            الطلاب على فهم المفاهيم البصرية بشكل أفضل وأسرع.</p>
+
+        <div class="highlight">
+            <h3>لماذا اخترت موضوع التصميم البصري؟</h3>
+            <p>تم اختيار موضوع التصميم البصري لأنه من الأساسيات المهمة في مجال الوسائط المتعددة. معظم الطلاب يواجهون
+                صعوبة في فهم مفاهيم الألوان والتوازن البصري، لذلك كان من الضروري إنشاء منصة تعليمية تفاعلية تساعدهم على
+                استيعاب هذه المفاهيم من خلال أمثلة بصرية واضحة ومقاطع فيديو تعليمية.</p>
+        </div>
+
+        <h2>أهداف المشروع</h2>
+        <ul>
+            <li>تعليم أساسيات التصميم البصري بطريقة تفاعلية</li>
+            <li>توضيح مبادئ الوسائط المتعددة من خلال أمثلة عملية</li>
+            <li>تقديم تجربة تعليمية ممتعة ومفيدة للطلاب</li>
+            <li>استخدام أحدث تقنيات الويب لضمان الأداء الأمثل</li>
+        </ul>
+    </div>
+
+    <!-- الصفحة الثالثة: هيكل الموقع -->
+    <div class="page">
+        <h1>هيكل الموقع</h1>
+
+        <div class="structure-tree">
+            Visual_Learning_Hub/
+            ├── index.html # الصفحة الرئيسية
+            ├── styles.css # ملف التنسيقات
+            ├── script.js # ملف التفاعل
+            ├── README.md # دليل المشروع
+            ├── images/ # مجلد الصور
+            │ ├── color-theory-poster.webp
+            │ ├── image-optimization-poster.webp
+            │ └── design-elements-poster.webp
+            └── videos/ # مجلد الفيديوهات
+            ├── The Power of Colors.mp4
+            ├── Optimizing Images for the Web.mp4
+            └── Building Balanced Designs.mp4
+        </div>
+
+        <h2>وظيفة كل ملف</h2>
+
+        <table>
+            <tr>
+                <th>الملف/المجلد</th>
+                <th>الوظيفة</th>
+            </tr>
+            <tr>
+                <td>index.html</td>
+                <td>الصفحة الرئيسية التي تحتوي على جميع أقسام الموقع</td>
+            </tr>
+            <tr>
+                <td>styles.css</td>
+                <td>تنسيق العناصر والألوان والتصميم العام</td>
+            </tr>
+            <tr>
+                <td>script.js</td>
+                <td>التفاعلات والأنيميشن والوظائف الديناميكية</td>
+            </tr>
+            <tr>
+                <td>images/</td>
+                <td>الصور التعليمية بصيغة WEBP</td>
+            </tr>
+            <tr>
+                <td>videos/</td>
+                <td>الفيديوهات التعليمية بصيغة MP4</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- الصفحة الرابعة: محتوى الصفحات -->
+    <div class="page">
+        <h1>محتوى الصفحات</h1>
+
+        <h2>1. الصفحة الرئيسية (Home)</h2>
+        <p>تعرض تعريف بالموقع وشعاره ورسالة المشروع. تحتوي على خلفية تعليمية متحركة بسيطة وشعار الموقع بصيغة SVG. تهدف
+            إلى ترحيب الزوار وتوضيح الهدف من الموقع.</p>
+
+        <h2>2. الأساسيات البصرية (Visual Basics)</h2>
+        <p>تشرح مفهوم الألوان والتوازن البصري في التصميم من خلال عجلة ألوان تفاعلية SVG وفيديو تعليمي بعنوان "The Power
+            of Colors". يتضمن الفيديو شرحاً صوتياً ونصوصاً متزامنة توضح الألوان الأساسية والثانوية.</p>
+
+        <h2>3. تحسين الصور (Image Optimization)</h2>
+        <p>تعرض كيفية معالجة الصور وضغطها بدون فقدان الجودة. تحتوي على مخطط ضغط SVG يوضح عملية تحسين الصور وفيديو تعليمي
+            "Optimizing Images for the Web" يشرح تقنيات الضغط والحفظ.</p>
+
+        <h2>4. عناصر التصميم (Design Elements)</h2>
+        <p>تشرح تكوين التصميم (النص، الصورة، المسافة، المحاذاة) من خلال رسم توضيحي لتوازن التصميم وفيديو "Building
+            Balanced Designs" يوضح مبادئ التوازن والتكوين البصري.</p>
+
+        <h2>5. حول المشروع (About)</h2>
+        <p>تعريف بالمشروع وطريقة التواصل. تحتوي على أيقونات SVG بسيطة للبريد والتواصل الاجتماعي ومعلومات عن استخدام
+            الذكاء الاصطناعي في المشروع.</p>
+    </div>
+
+    <!-- الصفحة الخامسة: الوسائط المتعددة -->
+    <div class="page">
+        <h1>الوسائط المتعددة المستخدمة</h1>
+
+        <table>
+            <tr>
+                <th>نوع الوسائط</th>
+                <th>الاسم</th>
+                <th>الصيغة</th>
+                <th>الأداة المستخدمة</th>
+                <th>الغرض</th>
+            </tr>
+            <tr>
+                <td>صورة</td>
+                <td>color-theory-poster.webp</td>
+                <td>WEBP</td>
+                <td>DALL·E</td>
+                <td>شرح نظرية الألوان</td>
+            </tr>
+            <tr>
+                <td>صورة</td>
+                <td>image-optimization-poster.webp</td>
+                <td>WEBP</td>
+                <td>DALL·E</td>
+                <td>توضيح تحسين الصور</td>
+            </tr>
+            <tr>
+                <td>صورة</td>
+                <td>design-elements-poster.webp</td>
+                <td>WEBP</td>
+                <td>DALL·E</td>
+                <td>شرح عناصر التصميم</td>
+            </tr>
+            <tr>
+                <td>فيديو</td>
+                <td>The Power of Colors.mp4</td>
+                <td>MP4</td>
+                <td>Pika Labs</td>
+                <td>توضيح تأثير الألوان</td>
+            </tr>
+            <tr>
+                <td>فيديو</td>
+                <td>Optimizing Images for the Web.mp4</td>
+                <td>MP4</td>
+                <td>Pika Labs</td>
+                <td>تعليم تحسين الصور</td>
+            </tr>
+            <tr>
+                <td>فيديو</td>
+                <td>Building Balanced Designs.mp4</td>
+                <td>MP4</td>
+                <td>Pika Labs</td>
+                <td>شرح مبادئ التصميم</td>
+            </tr>
+            <tr>
+                <td>شعار</td>
+                <td>visual-learning-hub-logo.svg</td>
+                <td>SVG</td>
+                <td>Canva</td>
+                <td>هوية بصرية للموقع</td>
+            </tr>
+        </table>
+
+        <div class="ai-tools">
+            <h3>✨ ملاحظة مهمة</h3>
+            <p>جميع الصور والفيديوهات في هذا الموقع تم توليدها باستخدام أدوات الذكاء الاصطناعي (AI Tools) حسب متطلبات
+                الوظيفة. هذا يضمن جودة عالية ومتناسقة مع الأهداف التعليمية.</p>
+        </div>
+    </div>
+
+    <!-- الصفحة السادسة: التصميم والألوان -->
+    <div class="page">
+        <h1>تصميم الواجهة</h1>
+
+        <h2>نظام الألوان</h2>
+        <p>تم اختيار نظام ألوان تعليمي هادئ ومريح للعين:</p>
+        <ul>
+            <li><strong>الأزرق الأساسي (#4A90E2):</strong> يمثل الثقة والهدوء، مناسب للتعلم</li>
+            <li><strong>البنفسجي الثانوي (#8B5CF6):</strong> يرمز للإبداع والابتكار</li>
+            <li><strong>البرتقالي المميز (#F59E0B):</strong> يجذب الانتباه للأزرار والدعوات للعمل</li>
+            <li><strong>الألوان الفاتحة:</strong> للخلفيات والتأكيدات</li>
+        </ul>
+
+        <h2>الخطوط</h2>
+        <p>تم استخدام خط <strong>Cairo</strong> العربي الحديث لأنه:</p>
+        <ul>
+            <li>واضح ومقروء على جميع الأجهزة</li>
+            <li>يدعم اللغة العربية بشكل مثالي</li>
+            <li>يتماشى مع التصميم التعليمي</li>
+        </ul>
+
+        <h2>التأثيرات والحركة</h2>
+        <div class="tech-list">
+            <div class="tech-item">
+                <h3>Hover Effects</h3>
+                <p>تأثيرات عند تمرير الماوس على العناصر</p>
+            </div>
+            <div class="tech-item">
+                <h3>Scroll Animations</h3>
+                <p>رسوم متحركة عند التمرير</p>
+            </div>
+            <div class="tech-item">
+                <h3>SVG Interactions</h3>
+                <p>تفاعل مع الرسوم التوضيحية</p>
+            </div>
+            <div class="tech-item">
+                <h3>Smooth Transitions</h3>
+                <p>انتقالات سلسة بين الحالات</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- الصفحة السابعة: الذكاء الاصطناعي -->
+    <div class="page">
+        <h1>استخدام الذكاء الاصطناعي</h1>
+
+        <div class="ai-tools">
+            <h2>الأدوات المستخدمة</h2>
+
+            <h3>1. توليد الصور - DALL·E</h3>
+            <p>تم استخدام DALL·E لتوليد جميع الصور التوضيحية:</p>
+            <ul>
+                <li>ملصقات الفيديوهات التعليمية</li>
+                <li>رسوم توضيحية للعجلة اللونية</li>
+                <li>مخططات تحسين الصور</li>
+                <li>رسوم عناصر التصميم</li>
+            </ul>
+
+            <h3>2. توليد الفيديوهات - Pika Labs</h3>
+            <p>تم استخدام Pika Labs لإنشاء الفيديوهات التعليمية:</p>
+            <ul>
+                <li>فيديو "The Power of Colors" - 2:30 دقيقة</li>
+                <li>فيديو "Optimizing Images for the Web" - 3:15 دقيقة</li>
+                <li>فيديو "Building Balanced Designs" - 2:45 دقيقة</li>
+            </ul>
+
+            <h3>3. كتابة المحتوى - ChatGPT</h3>
+            <p>تم استخدام ChatGPT لكتابة:</p>
+            <ul>
+                <li>النصوص التعليمية</li>
+                <li>وصف الفيديوهات</li>
+                <li>محتوى الصفحات</li>
+                <li>التوثيق التقني</li>
+            </ul>
+        </div>
+
+        <h2>مميزات استخدام الذكاء الاصطناعي</h2>
+        <ul>
+            <li>توفير الوقت والجهد في التطوير</li>
+            <li>ضمان جودة عالية ومتناسقة</li>
+            <li>تكلفة منخفضة مقارنة بالطرق التقليدية</li>
+            <li>إمكانية التخصيص حسب الحاجة</li>
+        </ul>
+    </div>
+
+    <!-- الصفحة الثامنة: التقنيات البرمجية -->
+    <div class="page">
+        <h1>التقنيات البرمجية</h1>
+
+        <h2>اللغات المستخدمة</h2>
+        <div class="tech-list">
+            <div class="tech-item">
+                <h3>HTML5</h3>
+                <p>هيكل الموقع الدلالي</p>
+            </div>
+            <div class="tech-item">
+                <h3>CSS3</h3>
+                <p>التصميم والرسوم المتحركة</p>
+            </div>
+            <div class="tech-item">
+                <h3>JavaScript ES6+</h3>
+                <p>التفاعل والحركة</p>
+            </div>
+            <div class="tech-item">
+                <h3>SVG</h3>
+                <p>الرسوم التوضيحية التفاعلية</p>
+            </div>
+        </div>
+
+        <h2>نوع الموقع</h2>
+        <p>هذا موقع <strong>Static Website</strong> لا يستخدم قاعدة بيانات، مما يجعله:</p>
+        <ul>
+            <li>سريع التحميل</li>
+            <li>سهل النشر</li>
+            <li>آمن ومستقر</li>
+            <li>مناسب للمحتوى التعليمي</li>
+        </ul>
+
+        <h2>تحسين الأداء</h2>
+        <table>
+            <tr>
+                <th>التقنية</th>
+                <th>الوصف</th>
+                <th>الفوائد</th>
+            </tr>
+            <tr>
+                <td>صيغ الصور المحسنة</td>
+                <td>WEBP + AVIF</td>
+                <td>حجم أصغر وجودة أعلى</td>
+            </tr>
+            <tr>
+                <td>Lazy Loading</td>
+                <td>تحميل الفيديوهات عند الطلب</td>
+                <td>سرعة تحميل أسرع</td>
+            </tr>
+            <tr>
+                <td>CSS Grid & Flexbox</td>
+                <td>تخطيط مرن ومتجاوب</td>
+                <td>يعمل على جميع الأجهزة</td>
+            </tr>
+            <tr>
+                <td>Intersection Observer</td>
+                <td>رسوم متحركة محسنة</td>
+                <td>أداء أفضل</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- الصفحة التاسعة: رابط الموقع -->
+    <div class="page">
+        <h1>رابط الموقع</h1>
+
+        <div class="highlight">
+            <h2>🌐 الموقع المباشر</h2>
+            <p><strong>الرابط:</strong> <a href="https://visual-learning-hub.netlify.app/"
+                    target="_blank">https://visual-learning-hub.netlify.app/</a></p>
+            <p>تم رفع الموقع على منصة Netlify المجانية لضمان الوصول السريع والموثوق.</p>
+        </div>
+
+        <h2>مميزات الاستضافة</h2>
+        <ul>
+            <li>استضافة مجانية وموثوقة</li>
+            <li>سرعة تحميل عالية</li>
+            <li>دعم HTTPS التلقائي</li>
+            <li>تحديث تلقائي عند تغيير الملفات</li>
+        </ul>
+
+        <h2>تعليمات الاستخدام</h2>
+        <ol>
+            <li>افتح الرابط في أي متصفح حديث</li>
+            <li>انتقل بين الأقسام باستخدام القائمة</li>
+            <li>اضغط على أي ملصق فيديو لتشغيله</li>
+            <li>استمتع بالمحتوى التعليمي التفاعلي</li>
+        </ol>
+
+        <h2>متطلبات النظام</h2>
+        <ul>
+            <li>متصفح حديث يدعم HTML5</li>
+            <li>اتصال بالإنترنت</li>
+            <li>JavaScript مفعل</li>
+            <li>دعم WebP للصور</li>
+        </ul>
+    </div>
+
+    <!-- الصفحة العاشرة: الخاتمة -->
+    <div class="page">
+        <h1>الخاتمة</h1>
+
+        <div class="conclusion">
+            <h2>ما تعلمته من هذا المشروع</h2>
+            <p>ساهم هذا المشروع بشكل كبير في فهمي العميق للوسائط المتعددة وتطبيقاتها العملية. تعلمت كيفية دمج الصور
+                والفيديوهات مع النصوص لإنشاء تجربة تعليمية شاملة ومفيدة. كما اكتسبت خبرة في استخدام أدوات الذكاء
+                الاصطناعي لتوليد المحتوى التعليمي.</p>
+
+            <h2>التحديات التي واجهتها</h2>
+            <ul>
+                <li><strong>ضغط الصور:</strong> كان تحويل الصور إلى صيغة WEBP مع الحفاظ على الجودة تحدياً تقنياً</li>
+                <li><strong>تنسيق الفيديوهات:</strong> ضبط أحجام الفيديوهات لتناسب جميع الشاشات</li>
+                <li><strong>التفاعل:</strong> إنشاء تجربة مستخدم سلسة مع الفيديوهات</li>
+                <li><strong>الأداء:</strong> تحسين سرعة التحميل مع المحتوى الغني</li>
+            </ul>
+
+            <h2>اقتراحات مستقبلية</h2>
+            <ul>
+                <li>إضافة المزيد من الفيديوهات التعليمية</li>
+                <li>تطوير نظام اختبارات تفاعلية</li>
+                <li>إضافة دعم للغات متعددة</li>
+                <li>تطوير تطبيق جوال مصاحب</li>
+                <li>إضافة نظام إدارة محتوى</li>
+            </ul>
+
+            <h2>الخلاصة</h2>
+            <p>تم إنجاز مشروع Visual Learning Hub بنجاح، حيث يحقق جميع الأهداف المطلوبة ويقدم تجربة تعليمية تفاعلية
+                ومفيدة للطلاب. المشروع يوضح أهمية دمج التقنيات الحديثة مع المحتوى التعليمي لتحسين عملية التعلم.</p>
+        </div>
+
+        <div style="text-align: center; margin-top: 2cm; font-size: 0.9em; color: #666;">
+            <p>تم إنجاز هذا التقرير في أكتوبر 2025</p>
+            <p>Visual Learning Hub - مركز التعلم البصري</p>
+        </div>
+    </div>
+</body>
+
+</html>
